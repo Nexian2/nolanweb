@@ -1,0 +1,105 @@
+
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+    background-color: #c5c5c534;
+    color: #333;
+}
+header {
+    background-color: #0099ff;
+    color: rgb(255, 255, 255);
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgb(255, 255, 255);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #000000;
+    border-bottom: 5px solid #eee;
+    padding-bottom: 6px;
+}
+
+article h3 {
+    margin-top: 25px;
+    color: #000000;
+}
+p {
+    margin: 10px 0;
+    text-align: justify;
+}
+
+ul, ol {
+    margin: 10px 0 10px 20px;
+}
+
+figure {
+    text-align: center;
+    margin: 20px 0;
+}
+
+figure img {
+    max-width: 100%;
+    border-radius: 16px;
+    box-shadow: 2px 20px 20px rgb(0, 0, 0);
+}
+
+.highlight {
+    background: #ffffff;
+    padding: 8px 12px;
+    border-left: 4px solid #0687ff;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-top: 40px;
+    padding: 15px 0;
+}
+
+/*responsive */  
+@media (max-width: 768px) {
+header {
+    padding: 20px 10px;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+main {
+    margin: 10px;
+    padding: 15px;
+}
+
+section h2 {
+    font-size: 20px;
+}
+
+article h3 {
+    font-size: 18px;
+}
+
+p {
+    font-size: 14px;
+}
+
+}
